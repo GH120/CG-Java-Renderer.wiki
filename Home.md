@@ -10,6 +10,7 @@
 ![Misto](https://user-images.githubusercontent.com/90730714/235528338-fd19e706-d53d-40f2-820f-b6ac32cc2b86.png)
 ![Especular1](https://user-images.githubusercontent.com/90730714/235527741-3ffda6aa-d1b7-448c-a82c-56443a683a4c.png)
 ![Glossy1](https://user-images.githubusercontent.com/90730714/235527747-a832fbd5-f256-4de3-91c1-bd4fae85c0da.png)
+![Captura de tela 2023-06-20 183640](https://github.com/GH120/CG-Java-Renderer/assets/90730714/673b8633-ea50-40f7-979a-be3d9139671d)
 ![Captura de tela 2023-07-17 152508](https://github.com/GH120/CG-Java-Renderer/assets/90730714/b0dba2ca-a286-4047-99aa-37f549f2ab80)
 ![Captura de tela 2023-07-18 123425](https://github.com/GH120/CG-Java-Renderer/assets/90730714/b05711c8-96ff-41b9-a90a-92393cd05edc)
 ![Captura de tela 2023-07-18 140806](https://github.com/GH120/CG-Java-Renderer/assets/90730714/6a1c0814-4c4d-4321-9ae4-dae15d902184)
