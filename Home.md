@@ -17,5 +17,4 @@
 ![Captura de tela 2023-07-19 192906](https://github.com/GH120/CG-Java-Renderer/assets/90730714/361b99f4-91e2-4c71-9882-abffd91b3463)
 ![Captura de tela 2023-07-20 214940](https://github.com/GH120/CG-Java-Renderer/assets/90730714/a2aa5710-7916-4bce-85a1-a6b62c72e453)
 ![Captura de tela 2023-07-20 224527](https://github.com/GH120/CG-Java-Renderer/assets/90730714/ad5f2345-c137-45a6-b053-3f33d6d9acd8)
-![Captura de tela 2023-07-20 225352](https://github.com/GH120/CG-Java-Renderer/assets/90730714/ab668ae1-dca3-47db-ba8f-4fbe607ae2c0)
 ![Captura de tela 2023-06-20 183640](https://github.com/GH120/CG-Java-Renderer/assets/90730714/06d1d545-1559-4dc0-b630-b664542a1f52)
