@@ -19,3 +19,4 @@
 ![Captura de tela 2023-07-20 125959](https://github.com/GH120/CG-Java-Renderer/assets/90730714/87f31e7c-8373-423d-9395-ac373c58603c)
 ![Captura de tela 2023-07-20 225352](https://github.com/GH120/CG-Java-Renderer/assets/90730714/07195ee6-5537-467d-bac1-3e0c7d06b65e)
 
+![Captura de tela 2023-07-21 223956](https://github.com/GH120/CG-Java-Renderer/assets/90730714/807d2ad7-8312-425a-bd66-d4b7319e87b7)
